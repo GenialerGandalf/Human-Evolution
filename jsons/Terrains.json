@@ -181,7 +181,7 @@
         "food": 2,
         "production": 1,
         "movementCost": 1,
-        "RGB": [97, 91, 29],
+        "RGB": [133, 126, 42],
         "uniques": [
             "Occurs at temperature between [0.6] and [0.7] and humidity between [0.5] and [1]",
             "Occurs at temperature between [0.7] and [0.8] and humidity between [0.5] and [0.7]",
