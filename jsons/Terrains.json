@@ -253,7 +253,9 @@
 		"defenceBonus": 0.25,
 		"RGB": [105,125,72],
 		"occursOn": ["Tundra","Plains","Grassland","Desert","Snow","Steppe","Taiga","Dry Savanna","Savanna","Rainforest"],
-		"uniques": ["Rough terrain",
+		"uniques": [
+			"Rough terrain",
+			"Becomes [Jungle] when adjacent to [Terrain]",
 					"[+5] Strength for cities built on this terrain",
 					"Has an elevation of [1] for visibility calculations",
 					"Occurs in groups around high elevations",
@@ -297,7 +299,7 @@
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
-		"occursOn": ["Plains","Grassland","Savanna","Rainforest"],
+		"occursOn": ["Savanna","Rainforest"],
 		"uniques": [
 			"Rough terrain", "Vegetation",
 			"Blocks line-of-sight from tiles at same elevation",
