@@ -255,7 +255,7 @@
 		"occursOn": ["Tundra","Plains","Grassland","Desert","Snow","Steppe","Taiga","Dry Savanna","Savanna","Rainforest"],
 		"uniques": [
 			"Rough terrain",
-			"Becomes [Jungle] when adjacent to [Terrain]",
+			"Becomes [Jungle] when adjacent to [Rainforest]",
 					"[+5] Strength for cities built on this terrain",
 					"Has an elevation of [1] for visibility calculations",
 					"Occurs in groups around high elevations",
