@@ -85,7 +85,7 @@
             "A Region is formed with at least [30]% [Tundra] tiles and [Snow] tiles, with priority [1]",
             "Considered [Food] when determining start locations <in [Tundra] Regions>",
             "Considered [Desirable] when determining start locations <in [Tundra] Regions>",
-            "Becomes [Taige] when adjacent to [River]",
+            "Becomes [Taiga] when adjacent to [River]",
             "Every [16] tiles with this terrain will receive a major deposit of a strategic resource."
         ]
     },
