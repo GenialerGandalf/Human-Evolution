@@ -249,7 +249,7 @@
 		"overrideStats": true,
 		"defenceBonus": 0.25,
 		"RGB": [105,125,72],
-		"occursOn": ["Tundra","Plains","Grassland","Desert","Snow"],
+		"occursOn": ["Tundra","Plains","Grassland","Desert","Snow","Steppe","Taiga","Dry Savanna","Savanna","Rainforest"],
 		"uniques": ["Rough terrain",
 					"[+5] Strength for cities built on this terrain",
 					"Has an elevation of [1] for visibility calculations",
@@ -271,7 +271,7 @@
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
-		"occursOn": ["Tundra","Plains","Grassland","Hill"],
+		"occursOn": ["Tundra","Plains","Grassland","Hill","Taiga","Savanna"],
 		"uniques": ["Rough terrain", "Vegetation",
 					"Provides a one-time Production bonus to the closest city when cut down",
 					"Blocks line-of-sight from tiles at same elevation",
@@ -294,7 +294,7 @@
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
-		"occursOn": ["Plains","Grassland"],
+		"occursOn": ["Plains","Grassland","Savanna","Rainforest"],
 		"uniques": [
 			"Rough terrain", "Vegetation",
 			"Blocks line-of-sight from tiles at same elevation",
@@ -400,7 +400,7 @@
     // Modders take heed:
     // * This never exists on the map, it's a placeholder to allow you to mod the actual river's stats.
     // * The name is hardcoded to apply stats and the Stats Unique when a tile has one or more edges with an actual river.
-    // * No other Unique is implemented and will work - for now.
+    // * No other Unique is implemented and will work - for now,
     {
         "name": "River",
         "type": "TerrainFeature",
