@@ -147,7 +147,7 @@
         "food": 1,
         "production": 1,
         "movementCost": 1,
-        "RGB": [220, 153, 65],
+        "RGB": [114, 131, 39],
         "uniques": [
             "Occurs at temperature between [0.2] and [0.3] and humidity between [0] and [0.4]",
             "Occurs at temperature between [0.3] and [0.4] and humidity between [0.2] and [0.5]",
@@ -165,7 +165,7 @@
         "food": 1,
         "production": 1,
         "movementCost": 1,
-        "RGB": [210, 133, 60],
+        "RGB": [195, 151, 55],
         "uniques": [
             "Occurs at temperature between [0.6] and [0.7] and humidity between [0.4] and [0.5]",
             "Occurs at temperature between [0.7] and [0.8] and humidity between [0.3] and [0.5]",
@@ -181,7 +181,7 @@
         "food": 2,
         "production": 1,
         "movementCost": 1,
-        "RGB": [195, 151, 55],
+        "RGB": [97, 91, 29],
         "uniques": [
             "Occurs at temperature between [0.6] and [0.7] and humidity between [0.5] and [1]",
             "Occurs at temperature between [0.7] and [0.8] and humidity between [0.5] and [0.7]",
